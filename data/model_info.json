@@ -1,11 +1,11 @@
 {
  "smoke": {
-  "nights": 334,
-  "bad_nights": 248
+  "nights": 341,
+  "bad_nights": 255
  },
  "strong": {
-  "nights": 334,
-  "bad_nights": 116
+  "nights": 341,
+  "bad_nights": 119
  },
- "trained_until": "2026-11-16"
+ "trained_until": "2026-11-23"
 }
