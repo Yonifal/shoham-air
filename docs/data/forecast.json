@@ -24,6 +24,12 @@
    "strong": 0.0,
    "window": null,
    "peak": null,
+   "official": {
+    "level": "low",
+    "prob": 0.0,
+    "window": null,
+    "issued": "16:43"
+   },
    "rest": {
     "prob": 0.13,
     "level": "low",
@@ -735,5 +741,5 @@
    "risk": 0.04
   }
  ],
- "updated": "2026-12-02T16:43+02:00"
+ "updated": "2026-12-02T17:44+02:00"
 }
