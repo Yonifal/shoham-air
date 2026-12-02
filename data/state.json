@@ -1,1 +1,1 @@
-{"forecast_sent": "2026-12-01", "levels": {"2026-12-02": "low", "2026-12-03": "low"}, "official": {}, "ntfy": {"pm15": true, "bz15": false, "bz3": false, "pm37": true}, "live_status": "clean"}
+{"forecast_sent": "2026-12-01", "levels": {"2026-12-02": "low", "2026-12-03": "low"}, "official": {}, "ntfy": {"pm15": true, "bz15": false, "bz3": false, "pm37": false}, "live_status": "clean"}
