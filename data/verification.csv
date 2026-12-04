@@ -24,3 +24,4 @@ night,forecast,prob,issued,smoke_hours,bz_max,peak,bad,outcome,note
 2026-11-30,low,0.04,15:26,3,1.3,23:00,True,miss,
 2026-12-01,low,0.08,16:45,4,1.24,19:00,True,miss,
 2026-12-02,low,0.0,16:43,0,0.49,18:00,False,hit,
+2026-12-03,low,0.02,15:37,0,0.54,04:00,False,hit,
