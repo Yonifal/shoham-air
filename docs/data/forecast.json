@@ -27,6 +27,15 @@
     "23:00"
    ],
    "peak": "20:00",
+   "official": {
+    "level": "uncertain",
+    "prob": 0.36,
+    "window": [
+     "19:00",
+     "23:00"
+    ],
+    "issued": "15:39"
+   },
    "rest": {
     "prob": 0.2,
     "level": "uncertain",
@@ -738,5 +747,5 @@
    "risk": 0.01
   }
  ],
- "updated": "2026-12-05T15:39+02:00"
+ "updated": "2026-12-05T16:40+02:00"
 }
