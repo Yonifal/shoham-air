@@ -1,12 +1,12 @@
 {
  "last": {
-  "night": "2026-12-03",
+  "night": "2026-12-04",
   "forecast": "low",
-  "prob": "0.02",
-  "issued": "15:37",
+  "prob": "0.0",
+  "issued": "15:29",
   "smoke_hours": 0,
-  "bz_max": 0.54,
-  "peak": "04:00",
+  "bz_max": 0.43,
+  "peak": "18:00",
   "bad": false,
   "outcome": "hit",
   "note": NaN,
@@ -14,26 +14,14 @@
   "forecast_label": "לילה נקי"
  },
  "stats": {
-  "nights": 26,
-  "scored": 23,
-  "hits": 19,
+  "nights": 27,
+  "scored": 24,
+  "hits": 20,
   "false_alarms": 1,
   "misses": 3,
   "open": 3
  },
  "history": [
-  {
-   "night": "2026-11-20",
-   "forecast": "high",
-   "prob": "1.0",
-   "issued": "16:21",
-   "smoke_hours": "12",
-   "bz_max": "3.81",
-   "peak": "01:00",
-   "bad": "True",
-   "outcome": "hit",
-   "note": NaN
-  },
   {
    "night": "2026-11-21",
    "forecast": "high",
@@ -183,13 +171,25 @@
    "forecast": "low",
    "prob": "0.02",
    "issued": "15:37",
-   "smoke_hours": 0,
-   "bz_max": 0.54,
+   "smoke_hours": "0",
+   "bz_max": "0.54",
    "peak": "04:00",
+   "bad": "False",
+   "outcome": "hit",
+   "note": NaN
+  },
+  {
+   "night": "2026-12-04",
+   "forecast": "low",
+   "prob": "0.0",
+   "issued": "15:29",
+   "smoke_hours": 0,
+   "bz_max": 0.43,
+   "peak": "18:00",
    "bad": false,
    "outcome": "hit",
    "note": NaN
   }
  ],
- "updated": "2026-12-04T07:00+02:00"
+ "updated": "2026-12-05T13:05+02:00"
 }
