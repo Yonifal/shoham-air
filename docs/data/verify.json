@@ -1,39 +1,27 @@
 {
  "last": {
-  "night": "2026-12-05",
-  "forecast": "uncertain",
-  "prob": "0.36",
-  "issued": "15:39",
+  "night": "2026-12-06",
+  "forecast": "low",
+  "prob": "0.0",
+  "issued": "15:27",
   "smoke_hours": 0,
-  "bz_max": 0.86,
-  "peak": "23:00",
+  "bz_max": 0.46,
+  "peak": "18:00",
   "bad": false,
-  "outcome": "open",
+  "outcome": "hit",
   "note": NaN,
-  "text": "לא התחייבנו (המודלים היו חלוקים)",
-  "forecast_label": "לא ודאי"
+  "text": "צדקנו: הלילה היה נקי",
+  "forecast_label": "לילה נקי"
  },
  "stats": {
-  "nights": 28,
-  "scored": 24,
-  "hits": 20,
+  "nights": 29,
+  "scored": 25,
+  "hits": 21,
   "false_alarms": 1,
   "misses": 3,
   "open": 4
  },
  "history": [
-  {
-   "night": "2026-11-22",
-   "forecast": "uncertain",
-   "prob": "0.55",
-   "issued": "15:24",
-   "smoke_hours": "5",
-   "bz_max": "3.24",
-   "peak": "02:00",
-   "bad": "True",
-   "outcome": "open",
-   "note": NaN
-  },
   {
    "night": "2026-11-23",
    "forecast": "high",
@@ -183,13 +171,25 @@
    "forecast": "uncertain",
    "prob": "0.36",
    "issued": "15:39",
-   "smoke_hours": 0,
-   "bz_max": 0.86,
+   "smoke_hours": "0",
+   "bz_max": "0.86",
    "peak": "23:00",
-   "bad": false,
+   "bad": "False",
    "outcome": "open",
+   "note": NaN
+  },
+  {
+   "night": "2026-12-06",
+   "forecast": "low",
+   "prob": "0.0",
+   "issued": "15:27",
+   "smoke_hours": 0,
+   "bz_max": 0.46,
+   "peak": "18:00",
+   "bad": false,
+   "outcome": "hit",
    "note": NaN
   }
  ],
- "updated": "2026-12-06T07:08+02:00"
+ "updated": "2026-12-07T07:06+02:00"
 }
