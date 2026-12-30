@@ -1,1 +1,1 @@
-{"forecast_sent": "2026-12-30", "levels": {"2026-12-30": "high", "2026-12-31": "high"}, "official": {"2026-12-30": {"level": "high", "prob": 0.97, "window": ["19:00", "09:00"], "issued": "15:09"}}, "ntfy": {"pm15": true, "bz15": true, "bz3": false, "pm37": false}, "live_status": "smoke", "update_sent": "2026-12-09"}
+{"forecast_sent": "2026-12-30", "levels": {"2026-12-31": "high", "2027-01-01": "high"}, "official": {}, "ntfy": {"pm15": true, "bz15": true, "bz3": false, "pm37": false}, "live_status": "smoke", "update_sent": "2026-12-09"}
