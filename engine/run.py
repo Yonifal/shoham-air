@@ -33,13 +33,26 @@ def level(p):
             return key, label
 
 
+OUTAGE_HOURS = 3
+
+
+def _last_live_time():
+    try:
+        return pd.Timestamp(json.loads((SITE_DATA / "live.json").read_text())["time"])
+    except Exception:
+        return None
+
+
 def cmd_live():
+    before = _last_live_time()
     st, raw = station.update_archive(days_back=2)
     raw = raw.mask(raw < 0)  # the unit sometimes reports negative values (sensor drift): treat as missing
     raw = raw.dropna(subset=["Benzene"])
+    gap_hours = 0 if before is None else (raw.index[-1] - before).total_seconds() / 3600
     now15 = raw.tail(3)                       # last 15 minutes of 5-min readings
     bz = float(now15.Benzene.mean())
     pm = now15["PM2.5"].mean()
+    fresh_h = (pd.Timestamp(datetime.now(IL).replace(tzinfo=None)) - raw.index[-1]).total_seconds() / 3600
     status = ("heavy" if bz >= BENZENE_HEAVY else "strong" if bz >= BENZENE_STRONG
               else "smoke" if bz >= BENZENE_SMOKE else "elevated" if bz >= 0.6 else "clean")
     # 48 whole hours ending with the current (possibly partial) hour
@@ -105,10 +118,15 @@ def cmd_live():
         "updated": datetime.now(IL).isoformat(timespec="minutes"),
     })
     s = _state()
-    s["ntfy"] = ntfy.check_thresholds(raw, s.get("ntfy", {}))
+    # after an outage the remembered levels are from before it: start clean, or a threshold that was
+    # "already above" back then would never alert again
+    if gap_hours > OUTAGE_HOURS:
+        s["ntfy"], s["live_status"] = {}, "clean"
+    if fresh_h <= OUTAGE_HOURS:
+        s["ntfy"] = ntfy.check_thresholds(raw, s.get("ntfy", {}))
     STATE.write_text(json.dumps(s, ensure_ascii=False))
     prev = s.get("live_status", "clean")
-    if status != prev:
+    if status != prev and fresh_h <= OUTAGE_HOURS:  # never announce an old reading as "now"
         msg = {
             "elevated": None,
             "smoke": f"🟠 יש עשן בהדרים: בנזן {bz:.2f} מק\"ג/מ\"ק. מומלץ לסגור חלונות.",
